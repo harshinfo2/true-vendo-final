@@ -1,0 +1,1 @@
+export default function Home(){return <section><div className="hero"><h1>Premium Hyperlocal Delivery for Every Neighborhood</h1><p>Scale multi-city operations with real-time logistics, payouts, and merchant growth tools.</p></div></section>}
